@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "crons": [
+    {
+      "path": "/api/send?type=morning",
+      "schedule": "0 0 * * *"
+    },
+    {
+      "path": "/api/send?type=evening",
+      "schedule": "0 15 * * *"
+    }
+  ]
+}
